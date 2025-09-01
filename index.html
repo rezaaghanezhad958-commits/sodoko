@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>سودوکو - وب‌اپ تلگرام</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>🧩 سودوکو</h1>
+    <p class="subtitle">یک وب‌اپ ساده برای تلگرام (مبتدی‌پسند)</p>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <button id="newGameBtn" class="btn">بازی جدید</button>
+      <button id="resetBtn" class="btn">پاک‌سازی</button>
+      <button id="checkBtn" class="btn outline">بررسی (بدون تلگرام)</button>
+      <label class="difficulty">
+        سختی:
+        <select id="difficulty">
+          <option value="easy">آسان</option>
+          <option value="medium" selected>متوسط</option>
+          <option value="hard">سخت</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="board" class="board" aria-label="جدول سودوکو"></section>
+
+    <section id="status" class="status" role="status" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      نکته: اگر این صفحه را خارج از تلگرام باز کرده‌اید، دکمه «بررسی (بدون تلگرام)» را بزنید.
+      در تلگرام، از دکمه آبی پایین (Main Button) استفاده می‌شود.
+    </p>
+  </footer>
+
+  <script src="puzzles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
